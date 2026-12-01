@@ -1,0 +1,22 @@
+{
+  "atualizado_em": null,
+  "feed": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias/noticias/RSS",
+  "noticias": [
+    {
+      "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
+      "data": "2026-11-24",
+      "resumo": "Resolução CGSN nº 196/2026 altera procedimentos de declaração e apuração e disciplina aspectos da transição para CBS e IBS.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria/",
+      "categoria": "Simples Nacional",
+      "fonte": "Receita Federal"
+    },
+    {
+      "titulo": "Receita Federal e Comitê Gestor do IBS publicam o Cronograma de Implementação dos Documentos Fiscais Eletrônicos da Reforma Tributária do Consumo",
+      "data": "2026-07-30",
+      "resumo": "Órgãos divulgaram ato conjunto com o cronograma de implementação dos documentos fiscais eletrônicos da Reforma Tributária.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/julho/receita-federal-e-comite-gestor-do-ibs-publicam-o-cronograma-de-implementacao-dos-documentos-fiscais-eletronicos-da-reforma-tributaria-do-consumo",
+      "categoria": "Documentos fiscais",
+      "fonte": "Receita Federal"
+    }
+  ]
+}
