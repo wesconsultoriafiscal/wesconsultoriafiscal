@@ -8,20 +8,34 @@ if(leadForm){leadForm.addEventListener('submit',e=>{e.preventDefault();const dat
 const proposalForm=document.getElementById('proposal-form');
 if(proposalForm){
   const serviceLabels=[...proposalForm.querySelectorAll('.lead-tabs .budget-tab')];
+  const operational=proposalForm.querySelector('#budget-operational');
+  const contactStep=proposalForm.querySelector('#budget-contact-step');
+  function syncProposalType(){
+    const selected=proposalForm.querySelector('input[name="servico"]:checked');
+    const isOutsourcing=selected?.value==='Terceirização Fiscal';
+    if(operational){operational.hidden=!isOutsourcing;operational.querySelectorAll('select').forEach(el=>el.disabled=!isOutsourcing)}
+    if(contactStep)contactStep.textContent=isOutsourcing?'4. CONTATO':'3. CONTATO';
+  }
   serviceLabels.forEach(label=>{
     const radio=label.querySelector('input[type="radio"]');
     radio.addEventListener('change',()=>{
       serviceLabels.forEach(l=>l.classList.remove('active'));
       if(radio.checked) label.classList.add('active');
+      syncProposalType();
     });
   });
+  syncProposalType();
   proposalForm.addEventListener('submit',e=>{
     e.preventDefault();
     const data=new FormData(proposalForm);
     const sn=Number(data.get('sn')||0), lp=Number(data.get('lp')||0), lr=Number(data.get('lr')||0);
     const total=sn+lp+lr;
     if(total<=0){alert('Informe ao menos uma empresa na carteira.');return;}
-    const msg=`Olá! Gostaria de solicitar uma proposta comercial da W&S.\n\nServiço: ${data.get('servico')}\nNome: ${data.get('nome')}\nEmpresa/Escritório: ${data.get('empresa')}\nWhatsApp: ${data.get('telefone')}\nE-mail: ${data.get('email')}\n\nComposição da carteira:\n- Simples Nacional: ${sn}\n- Lucro Presumido: ${lp}\n- Lucro Real: ${lr}\n- Total de empresas: ${total}\n\nSistema: ${data.get('sistema')||'Não informado'}\nVolume mensal: ${data.get('volume')||'Não informado'}\nPrazo: ${data.get('prazo')||'A definir'}\nPerfil: ${data.get('tipo')||'Não informado'}\n\nObservações: ${data.get('observacoes')||'Não informado'}\n\nGostaria de receber uma proposta personalizada.`;
+    const servico=data.get('servico');
+    const extra=servico==='Terceirização Fiscal'
+      ? `\nSistema: ${data.get('sistema')||'Não informado'}\nVolume mensal: ${data.get('volume')||'Não informado'}\nPrazo: ${data.get('prazo')||'A definir'}\nPerfil: ${data.get('tipo')||'Não informado'}\n`
+      : '';
+    const msg=`Olá! Gostaria de solicitar uma proposta comercial da W&S.\n\nServiço: ${servico}\nNome: ${data.get('nome')}\nEmpresa/Escritório: ${data.get('empresa')}\nWhatsApp: ${data.get('telefone')}\nE-mail: ${data.get('email')}\n\nComposição da carteira:\n- Simples Nacional: ${sn}\n- Lucro Presumido: ${lp}\n- Lucro Real: ${lr}\n- Total de empresas: ${total}\n${extra}\nObservações: ${data.get('observacoes')||'Não informado'}\n\nGostaria de receber uma proposta personalizada.`;
     window.open(`https://wa.me/5511965432991?text=${encodeURIComponent(msg)}`,'_blank');
   });
 }

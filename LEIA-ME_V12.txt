@@ -1,0 +1,12 @@
+W&S CONSULTORIA FISCAL — PORTAL V12
+
+Novidades:
+- Reforma Tributária destacada na homepage e no menu.
+- Página própria de mudanças da Reforma Tributária e impactos no fechamento fiscal.
+- Central de notícias oficiais automatizadas da v11 preservada.
+- Orçamento: contexto operacional aparece apenas em Terceirização Fiscal e é removido do WhatsApp quando Parametrização Domínio é selecionada.
+
+PUBLICAÇÃO: extraia este ZIP e envie O CONTEÚDO da pasta wesconsultoriafiscal-main para a raiz do repositório do GitHub, incluindo a pasta oculta .github/workflows.
+Antes de publicar, preserve backup da versão atual.
+ATENÇÃO: as notícias automáticas exigem a execução bem-sucedida do workflow nas Actions do GitHub. A inclusão do workflow no ZIP não prova que a automação já esteja funcionando no site publicado.
+Regras técnicas: conferir sempre a legislação oficial aplicável a cada caso.
