@@ -1,0 +1,1 @@
+Versão 13: menu superior reorganizado. Labels encurtados, quebra de linha removida e item duplicado "Solicitar proposta" removido da navegação, mantendo apenas o botão CTA.
