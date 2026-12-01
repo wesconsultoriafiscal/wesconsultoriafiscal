@@ -1,0 +1,23 @@
+W&S Portal v10 — 01/12/2026
+
+Esta versão foi criada a partir do pacote v9 enviado na conversa.
+
+Novidades:
+- parcerias.html: página comercial para escritórios contábeis
+- reforma-tributaria-2027.html: portal de orientação e links para materiais existentes
+- experiencia.html: frentes de atuação, sem clientes identificados ou métricas inventadas
+- equipe.html: apresentação institucional
+- perguntas-frequentes.html: dúvidas frequentes
+- index.html: segmentação para escritórios/empresas e chamadas adicionais
+- central-fiscal.html: pesquisa e filtros locais por Guias/Informativos
+- orcamento.html: novos campos opcionais (sistema, volume, prazo, tipo) enviados ao WhatsApp
+- css/style-v10.css e JS adaptados
+- sitemap.xml e robots.txt
+
+Publicação no GitHub Pages:
+1. Faça backup do repositório atual.
+2. Extraia este ZIP e envie o CONTEÚDO da pasta (arquivos na raiz) para o repositório.
+3. Aguarde o GitHub Pages publicar a versão.
+4. Verifique Central Fiscal, orçamento e links no celular.
+
+A publicação não foi realizada automaticamente. Informativos e orientações técnicas devem ser revisados antes de cada divulgação por mudanças de legislação.
